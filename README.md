@@ -11,6 +11,8 @@
 
 Custom n8n node for working with Yandex Wordstat API.
 
+![Wordstat node](https://raw.githubusercontent.com/Vlad-Loop/n8n-nodes-wordstat/master/screenshots/screen-1.png)
+
 **Why this node was created:** Yandex Wordstat is a powerful tool for keyword research and search query analysis. This custom node allows you to integrate Wordstat data directly into your n8n workflows, enabling automated keyword research, market analysis, and SEO optimization tasks.
 
 ## 🌟 Supported Features
