@@ -17,6 +17,7 @@ export class Wordstat implements INodeType {
         version: 1,
         subtitle: '={{$parameter["operation"]}}',
         description: 'Interact with Yandex Wordstat API',
+        usableAsTool: true,
         defaults: {
             name: 'Wordstat',
         },
@@ -174,7 +175,7 @@ export class Wordstat implements INodeType {
                     },
                 },
                 default: '',
-                description: 'Start date of the period. For daily: last 60 days. For weekly/monthly: from 2018-01-01.',
+                description: 'Start date of the period (YYYY-MM-DD). Daily: last 60 days. Weekly/Monthly: from 2018-01-01. Monthly: must be 1st day of month. Weekly: must be Monday.',
             },
             {
                 displayName: 'To Date',
@@ -186,7 +187,7 @@ export class Wordstat implements INodeType {
                     },
                 },
                 default: '',
-                description: 'End date of the period. Defaults to: end of last month (monthly), last Sunday (weekly), yesterday (daily).',
+                description: 'End date of the period (YYYY-MM-DD). Monthly: must be last day of month. Weekly: must be Sunday. Defaults: last month end (monthly), last Sunday (weekly), yesterday (daily).',
             },
 
             // Regions Fields
