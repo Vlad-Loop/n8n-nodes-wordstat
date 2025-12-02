@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-wordstat",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "n8n custom node for Yandex Wordstat API",
   "keywords": [
     "n8n-community-node-package",
